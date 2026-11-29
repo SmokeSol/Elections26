@@ -808,6 +808,14 @@
       "source_policy_id": "ATLAS395-SOURCE-POLICY-V1",
       "detections": 27,
       "authorized_sources": 14
+    },
+    {
+      "run_id": "2026-11-29--e4269bfdceca",
+      "date": "2026-11-29",
+      "run_at": "2026-11-29T14:14:25+00:00",
+      "source_policy_id": "ATLAS395-SOURCE-POLICY-V1",
+      "detections": 27,
+      "authorized_sources": 14
     }
   ]
 }
