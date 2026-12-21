@@ -127,7 +127,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/les-preparatifs-des-elections-du-23-septembre-au-coeur-de-deux-reunions-avec-les-chefs-et-cadres-des",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "e087c5d9a512d19d74553e5f77f9eacaa2a6ae774a2edbbc4a1e9cf6d68d474e",
       "intake_relevance_score": 14,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -142,13 +142,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/la-date-des-elections-des-membres-de-la-chambre-des-representants-fixee-au-mercredi-23-septembre-2026",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "0763f57754066dd967d5e02af349ea196ec688d25bc1aeaaa87d4591611ef4b1",
       "intake_relevance_score": 10,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-009df34234354755",
+      "id": "INTAKE-ac5a7152487dd5ad",
       "source": "T1_USFP_OFFICIAL",
       "source_role": "PUBLICATION_OFFICIELLE_D_UN_PARTI_DECLARATION_INTERESSEE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -157,13 +157,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://www.usfp.ma/fr/driss-lachguar-sadresse-aux-membres-conseil-de-lunion-arabe-de-jeunesse-socialiste/",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "009df342343547551e90e03df4c7145c6c04f01357afa7ab36772a9117a5ed1d",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "ac5a7152487dd5ad703dc4a03ee166bed916a88d0e9968aa754541a7b658fa6d",
       "intake_relevance_score": 10,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-4fb341a6deba147e",
+      "id": "INTAKE-0881eff12f6c58c0",
       "source": "T1_USFP_OFFICIAL",
       "source_role": "PUBLICATION_OFFICIELLE_D_UN_PARTI_DECLARATION_INTERESSEE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -172,13 +172,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://www.usfp.ma/fr/driss-lachguar-sentretient-president-parti-socialiste-belge/",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "4fb341a6deba147e5a9462bbc89d6ac442929506286502fbc76f755d37875595",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "0881eff12f6c58c0c3e402206a3b1f4aa2bb148663ba6ca086082535041bcc68",
       "intake_relevance_score": 9,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-d68def8c63033f92",
+      "id": "INTAKE-2dd61d99bf44fbe4",
       "source": "T1_USFP_OFFICIAL",
       "source_role": "PUBLICATION_OFFICIELLE_D_UN_PARTI_DECLARATION_INTERESSEE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -187,13 +187,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://www.usfp.ma/fr/sahara-conseil-de-linternationale-socialiste-adopte-recommandation-appuyant-solution-politique-negociee/",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "d68def8c63033f9201e3a0229eb660b112c4f8149575976c13282ccff80faaf2",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "2dd61d99bf44fbe40206687f490718724bbd1ca772cdfa69e81bd896462ecf67",
       "intake_relevance_score": 9,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-228cb0bee1a44387",
+      "id": "INTAKE-12b9208110680c0c",
       "source": "T0_MAROC_MA_ELECTIONS",
       "source_role": "SOURCE_INSTITUTIONNELLE_OFFICIELLE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -202,13 +202,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/icesco-ouverture-des-candidatures-pour-la-serie-detudes-specialisees-sur-lenseignement-de-larabe-aux",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "228cb0bee1a44387f3e82f7cbc5178a5f771864272e42f44321f7e4ae5b9fbe7",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "12b9208110680c0c20919005eb490ec99b81012035f7028af59222214b366b9e",
       "intake_relevance_score": 8,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-f30a7ebfca763a56",
+      "id": "INTAKE-0f2d3d367a691be6",
       "source": "T1_USFP_OFFICIAL",
       "source_role": "PUBLICATION_OFFICIELLE_D_UN_PARTI_DECLARATION_INTERESSEE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -217,13 +217,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://www.usfp.ma/fr/jeunesse-socialiste-celebre-journee-de-terre-a-mohemmadia/",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "f30a7ebfca763a5651b568bea82c0de6632762eeef8ba8e5f9bdd5a5e80c2020",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "0f2d3d367a691be69ec794e42c937ea30bd9eaf814644bf05a97a64573aa2514",
       "intake_relevance_score": 8,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-99875b54f1f853d7",
+      "id": "INTAKE-999d9a240172aa03",
       "source": "T1_USFP_OFFICIAL",
       "source_role": "PUBLICATION_OFFICIELLE_D_UN_PARTI_DECLARATION_INTERESSEE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -232,8 +232,8 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://www.usfp.ma/fr/rencontre-a-linstitut-superieur-journaliste/",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "99875b54f1f853d7085f146fdc76c8a43907da0b0d0f96f6640eaf3116cfe179",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "999d9a240172aa03b24cdfe71a9769e2a648bf5b0e9c922a64d11e355c869761",
       "intake_relevance_score": 8,
       "intake_status": "DETECTED_UNVERIFIED"
     },
@@ -247,7 +247,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/chambre-des-representants-ouverture-de-la-deuxieme-session-de-lannee-legislative-2024-2025",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "e52168b1f848cc60248b6b565d2b69ea35d701e006e17f1fbaf4f7e5a1d6de03",
       "intake_relevance_score": 6,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -262,7 +262,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/hajj-14472026-linscription-electronique-des-candidats-au-pelerinage-du-13-au-24-janvier",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "82725ee7736f9e057e12aed2676687790196ea092dcbd84e80fec641ff34a46e",
       "intake_relevance_score": 6,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -277,7 +277,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/le-maroc-porte-la-presidence-de-lalliance-mondiale-des-institutions-nationales-des-droits-de-lhomme",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "0d2fd8b98b22b9a2cbb78242e695f5cdd0d9b5f8ffff14239e4420c1b19f0be7",
       "intake_relevance_score": 6,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -292,7 +292,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/chambre-des-conseillers-la-1ere-session-de-lannee-legislative-2024-2025-un-bilan-legislatif-riche-et",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "199d3e8ed3bfb72ea1d920e2959646fb4bc83c658d8ea17d6ad116da8fd572fe",
       "intake_relevance_score": 5,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -307,7 +307,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/election-du-maroc-la-presidence-du-forum-des-presidents-des-commissions-des-ae-des-parlements",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "83556ab01f349fe428f3fb22034fd244f7550c6719909c029ae035ca4bb6c435",
       "intake_relevance_score": 5,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -322,7 +322,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/congres-americain-une-resolution-en-hommage-lalliance-historique-et-au-partenariat-strategique-entre",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "9c7d08b4498621cc9e3a022dd4cfe6d354a94be1e55d1886584b0c831a36424f",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -337,7 +337,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/culture-amazighe-ouverture-du-depot-des-candidatures-pour-des-projets-de-partenariat-avec-des",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "46c140071f65c14cbafa43567da4f406d1eb5fb49386af69b1880f02cd623a0f",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -352,7 +352,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/feuille-de-route-du-tourisme-plus-de-400-startups-touristiques-preselectionnees-par-le-programme",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "4831dad2fdb9c01fb7c644a2bcd15f93c58c20671439bb604ab10c0643e5d6bb",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -367,7 +367,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/hydrogene-vert-la-selection-dinvestisseurs-augure-dune-dynamique-prometteuse-conformement-la-vision",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "5974913191c8b905cd92d99bce894a09cb68d2bea6ee9887663ee191d03613f5",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -382,7 +382,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/m-talbi-alami-represente-sa-majeste-le-roi-la-ceremonie-dinvestiture-du-president-elu-de-la",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "c8dc4ed4864a93e4d66d74c294e40438372fe73d6e2c8ec2866e70c2702a53f1",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -397,7 +397,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/ouverture-des-candidatures-pour-la-4e-edition-du-prix-moubdiaat",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "97b9bf3d97660a08e56c3a55904260ac1c6e2b0f35cfaffbd9140c3ed813d4a0",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -412,7 +412,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/revision-des-listes-electorales-generales-possibilite-de-verifier-les-inscriptions-avant-le-17",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "6fa5e73e30747c44fc5aa879fe602ccd7d790858a0285d632ba3ef3823f8d719",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -427,13 +427,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/fr/actualites/video-game-incubator-appel-candidature-au-profit-des-startups-gaming-marocaines",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "b9aca3cee2bb3779ece904149face08af19d8d0112459fa752ad414b14865d06",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-72274aa8234e6865",
+      "id": "INTAKE-ea2a5762e2468e79",
       "source": "T1_PJD_OFFICIAL",
       "source_role": "PUBLICATION_OFFICIELLE_D_UN_PARTI_DECLARATION_INTERESSEE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -442,13 +442,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://www.pjd.ma/39820-20267.html",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "72274aa8234e6865540dce0c7d61269dfc84298c19077d3537cd6afcb0df54d4",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "ea2a5762e2468e791e0ef8ed5eb03d859f756e2ffa5a5ee86f4b5a065b4a4ff8",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-602752c7c173c223",
+      "id": "INTAKE-fed3b44342efc995",
       "source": "T1_PPS_OFFICIAL",
       "source_role": "PUBLICATION_OFFICIELLE_D_UN_PARTI_DECLARATION_INTERESSEE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -457,8 +457,8 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://pps.ma/elections2016/",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "602752c7c173c223771f0d26a0c3061119f800d8bf0af8d2a9f7b4236b2c3139",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "fed3b44342efc99556f539006c9a8b57fe2cd23b0e2bc7db68c8206152ef6e99",
       "intake_relevance_score": 4,
       "intake_status": "DETECTED_UNVERIFIED"
     },
@@ -472,13 +472,13 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/en/news/morocco-takes-helm-global-alliance-national-human-rights-institutions",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "91c854f76f7b94009183a2ace0a96cc4be1cfce22a503dce9ed6fb7e0294441b",
       "intake_relevance_score": 3,
       "intake_status": "DETECTED_UNVERIFIED"
     },
     {
-      "id": "INTAKE-5be6113464305c43",
+      "id": "INTAKE-6a9ce71d3933a696",
       "source": "T1_PPS_OFFICIAL",
       "source_role": "PUBLICATION_OFFICIELLE_D_UN_PARTI_DECLARATION_INTERESSEE",
       "status": "DETECTED_BY_DAILY_WATCH",
@@ -487,8 +487,8 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://pps.ma/election-electorale/",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
-      "content_sha256": "5be6113464305c436635d8fedb43443334f17a90c6755df47b88e50775dd54d3",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
+      "content_sha256": "6a9ce71d3933a696fa3d7a0478124c1079e065909bef2a3793ea47be1ad1d8f1",
       "intake_relevance_score": 3,
       "intake_status": "DETECTED_UNVERIFIED"
     },
@@ -502,7 +502,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/en/news/govt-head-hails-green-hydrogen-investor-selection-promising-aligned-royal-vision",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "fe9a731745043f51c0f291736537f1a5ed5cd76b0f57df990c0c27dceb04258e",
       "intake_relevance_score": 2,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -517,7 +517,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/en/news/moroccos-57th-uneca-presidency-election-reflects-african-trust-kingdoms-role-says-expert",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "12e76d8ea8dcfcf504086957dd6183ead48772bec06f7db736985bf966ded431",
       "intake_relevance_score": 2,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -532,7 +532,7 @@
       "reason": "Signal repéré automatiquement dans une source autorisée. Il reste hors du calcul tant qu'il n'a pas satisfait les critères de validation scientifique et de corroboration applicables.",
       "forecast_impact": "NONE",
       "url": "https://maroc.ma/es/noticias/la-red-africana-de-indh-respalda-la-candidatura-de-bouayach-la-presidencia-de-la-ganrhi",
-      "retrieved_at": "2026-12-20T10:49:25+00:00",
+      "retrieved_at": "2026-12-21T12:57:40+00:00",
       "content_sha256": "3568767a78383137e4f68e09bc3392a73340b5b616fadd526b54e36c0e84ef38",
       "intake_relevance_score": 2,
       "intake_status": "DETECTED_UNVERIFIED"
@@ -589,13 +589,13 @@
     "documented_signals": 29
   },
   "daily_watch": {
-    "run_id": "2026-12-20--e4269bfdceca",
-    "run_at": "2026-12-20T10:49:25+00:00",
+    "run_id": "2026-12-21--e4269bfdceca",
+    "run_at": "2026-12-21T12:57:40+00:00",
     "source_policy_id": "ATLAS395-SOURCE-POLICY-V1",
     "authorized_sources_scanned": 14,
     "detections": 28,
-    "probe_count": 197,
-    "probe_failures": 35,
+    "probe_count": 218,
+    "probe_failures": 32,
     "contract": "VEILLE_PRODUIT_SEULEMENT_AUCUNE_INCIDENCE_AUTOMATIQUE_SUR_LA_PROJECTION"
   }
 }
