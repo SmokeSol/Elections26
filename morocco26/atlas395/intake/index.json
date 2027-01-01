@@ -1056,6 +1056,14 @@
       "source_policy_id": "ATLAS395-SOURCE-POLICY-V1",
       "detections": 27,
       "authorized_sources": 14
+    },
+    {
+      "run_id": "2027-01-01--e4269bfdceca",
+      "date": "2027-01-01",
+      "run_at": "2027-01-01T13:38:58+00:00",
+      "source_policy_id": "ATLAS395-SOURCE-POLICY-V1",
+      "detections": 27,
+      "authorized_sources": 14
     }
   ]
 }
